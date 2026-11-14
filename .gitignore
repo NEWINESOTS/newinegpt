@@ -11,3 +11,5 @@ eval/compare/
 eval/blind/
 __pycache__/
 .DS_Store
+config.bat
+node_modules

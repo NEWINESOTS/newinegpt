@@ -13,6 +13,7 @@ Works on Windows / Linux / Mac: needs python (numpy, sentence-transformers for t
 The router is rule-based and deliberately simple; `kind` is printed so a tester can see which path answered.
 `source` says who wrote the final text: 'model' or 'code:...' (catalog lists, no-match replies and failed-validation fallbacks are code).
 """
+import utils.session
 import json, os, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
